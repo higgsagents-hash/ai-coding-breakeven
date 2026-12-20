@@ -3,7 +3,7 @@
 Compare monthly coding subscriptions (Claude Code / Cursor / GitHub Copilot) against direct API pricing (with prompt caching) across 470+ live OpenRouter models.
 
 ## Live Site
-- https://ai.studyroom.im/
+- https://studyroom.im/ai/
 
 ## Features
 - Live snapshot of OpenRouter public model pricing (`data/models-latest.json`) + daily diff tracker (`data/changelog.json`)
