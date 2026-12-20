@@ -3,7 +3,7 @@
 Compare monthly coding subscriptions (Claude Code / Cursor / GitHub Copilot) against direct API pricing (with prompt caching) across 470+ live OpenRouter models.
 
 ## Live Site
-- https://higgsagents-hash.github.io/ai-coding-breakeven/
+- https://ai.studyroom.im/
 
 ## Features
 - Live snapshot of OpenRouter public model pricing (`data/models-latest.json`) + daily diff tracker (`data/changelog.json`)
