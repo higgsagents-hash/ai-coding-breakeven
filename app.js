@@ -1,6 +1,8 @@
 (() => {
   "use strict";
 
+  const DATA_BASE = (window.location.pathname === "/ai" || window.location.pathname.startsWith("/ai/")) ? "/ai/data/" : "./data/";
+
   const QUICK_MODEL_IDS = [
     "anthropic/claude-sonnet-5.5",
     "anthropic/claude-fable-5.2",
@@ -693,9 +695,9 @@
     loadStateFromUrl();
     applyI18n();
     const [modelsRes, plansRes, changelogRes] = await Promise.all([
-      fetch("./data/models-latest.json"),
-      fetch("./data/plans.json"),
-      fetch("./data/changelog.json"),
+      fetch(`${DATA_BASE}models-latest.json`),
+      fetch(`${DATA_BASE}plans.json`),
+      fetch(`${DATA_BASE}changelog.json`),
     ]);
     const modelsData = await modelsRes.json();
     const plansData = await plansRes.json();
