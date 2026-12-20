@@ -1,0 +1,117 @@
+{
+  "verified_date": "2026-12-20",
+  "note_en": "Subscription prices change frequently. Verify current terms on each vendor's official pricing page before purchasing.",
+  "note_ko": "구독 요금제는 수시로 개편됩니다. 실제 결제 전 각 공식 요금제 페이지에서 최신 조건을 확인하세요.",
+  "plans": [
+    {
+      "id": "copilot-pro",
+      "vendor": "GitHub Copilot",
+      "name": "Pro",
+      "monthly_usd": 10,
+      "annual_monthly_usd": null,
+      "included_credit_usd": 15,
+      "source_url": "https://github.com/features/copilot/plans",
+      "highlight_en": "Unlimited inline completions + $15/mo AI Credits pool",
+      "highlight_ko": "무제한 자동완성 + 월 $15 AI 크레딧 포함"
+    },
+    {
+      "id": "cursor-plus",
+      "vendor": "Cursor",
+      "name": "Plus",
+      "monthly_usd": 8,
+      "annual_monthly_usd": 6.67,
+      "included_credit_usd": null,
+      "source_url": "https://cursor.com/pricing",
+      "highlight_en": "Base native/Grok model pool (no 3rd-party frontier models)",
+      "highlight_ko": "기본 네이티브/Grok 모델 풀 (타사 최상위 모델 미포함)"
+    },
+    {
+      "id": "claude-pro",
+      "vendor": "Claude",
+      "name": "Pro (Claude Code)",
+      "monthly_usd": 20,
+      "annual_monthly_usd": 16.67,
+      "included_credit_usd": null,
+      "source_url": "https://claude.com/pricing",
+      "highlight_en": "Includes Claude Code sharing rolling 5h/weekly usage pool with chat",
+      "highlight_ko": "Claude Code 포함 (웹/데스크톱 채팅과 5시간·주간 한도 공유)"
+    },
+    {
+      "id": "cursor-premium",
+      "vendor": "Cursor",
+      "name": "Premium",
+      "monthly_usd": 30,
+      "annual_monthly_usd": 25,
+      "included_credit_usd": null,
+      "source_url": "https://cursor.com/pricing",
+      "highlight_en": "Cloud Agents + Bugbot; 3rd-party models billed at API list rates via credits",
+      "highlight_ko": "Cloud Agents/Bugbot 포함, 타사 모델은 크레딧에서 API 정가 차감"
+    },
+    {
+      "id": "copilot-pro-plus",
+      "vendor": "GitHub Copilot",
+      "name": "Pro+",
+      "monthly_usd": 39,
+      "annual_monthly_usd": null,
+      "included_credit_usd": 70,
+      "source_url": "https://github.com/features/copilot/plans",
+      "highlight_en": "Unlimited completions + $70/mo AI Credits + premium models",
+      "highlight_ko": "무제한 자동완성 + 월 $70 AI 크레딧 + 상위 모델 접근"
+    },
+    {
+      "id": "claude-max",
+      "vendor": "Claude",
+      "name": "Max (5x)",
+      "monthly_usd": 100,
+      "annual_monthly_usd": null,
+      "included_credit_usd": 100,
+      "source_url": "https://claude.com/pricing",
+      "highlight_en": "5x Pro usage + $100/mo separate Claude Platform API credits",
+      "highlight_ko": "Pro 대비 5배 한도 + 별도 Claude Platform API 크레딧 $100 포함"
+    },
+    {
+      "id": "cursor-super",
+      "vendor": "Cursor",
+      "name": "Super",
+      "monthly_usd": 100,
+      "annual_monthly_usd": 83.33,
+      "included_credit_usd": null,
+      "source_url": "https://cursor.com/pricing",
+      "highlight_en": "15x Plus native pool + priority peak traffic access",
+      "highlight_ko": "Plus 대비 15배 네이티브 풀 + 피크 시간 우선 접근"
+    },
+    {
+      "id": "copilot-max",
+      "vendor": "GitHub Copilot",
+      "name": "Max",
+      "monthly_usd": 100,
+      "annual_monthly_usd": null,
+      "included_credit_usd": 200,
+      "source_url": "https://github.com/features/copilot/plans",
+      "highlight_en": "Unlimited completions + $200/mo AI Credits allowance",
+      "highlight_ko": "무제한 자동완성 + 월 $200 AI 크레딧 포함"
+    },
+    {
+      "id": "claude-ultra",
+      "vendor": "Claude",
+      "name": "Ultra (10x)",
+      "monthly_usd": 200,
+      "annual_monthly_usd": null,
+      "included_credit_usd": 200,
+      "source_url": "https://claude.com/pricing",
+      "highlight_en": "10x Pro weekly usage, no 5h cap for verified accounts + $200 API credits",
+      "highlight_ko": "주간 10배 한도(인증 계정 5시간 제한 해제) + API 크레딧 $200"
+    },
+    {
+      "id": "cursor-ultra",
+      "vendor": "Cursor",
+      "name": "Ultra",
+      "monthly_usd": 200,
+      "annual_monthly_usd": 166.67,
+      "included_credit_usd": null,
+      "source_url": "https://cursor.com/pricing",
+      "highlight_en": "50x Plus native pool for heavy multi-agent workflows",
+      "highlight_ko": "멀티 에이전트 헤비 유저용 Plus 대비 50배 네이티브 풀"
+    }
+  ]
+}

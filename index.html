@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Coding Breakeven — Subscription vs Direct API Calculator</title>
+  <meta name="description" content="Calculate when Claude Code, Cursor, or GitHub Copilot subscriptions beat direct API pricing (with prompt caching) across 470+ live OpenRouter models.">
+  <meta property="og:title" content="AI Coding Breakeven — Subscription vs Direct API">
+  <meta property="og:description" content="Live LLM pricing & prompt-cache breakeven calculator for coding agents.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">⇄</span>
+        <div>
+          <h1 data-i18n="title">AI 코딩 구독 vs API 손익분기 계산기</h1>
+          <p class="subtitle" data-i18n="subtitle">프롬프트 캐시 할인 포함 실측 단가 비교 · OpenRouter 실시간 스냅샷</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <span id="snapshotBadge" class="badge">Loading…</span>
+        <button id="langToggle" class="btn-ghost" type="button" aria-label="Toggle language">EN</button>
+        <button id="themeToggle" class="btn-ghost" type="button" aria-label="Toggle theme">☀</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="grid-main">
+      <div class="card controls-card">
+        <div class="card-head">
+          <h2 data-i18n="inputsHeading">1. 모델 &amp; 사용 패턴</h2>
+          <button id="copyShareBtn" class="btn-secondary" type="button" data-i18n="shareBtn">링크 복사</button>
+        </div>
+
+        <div class="field">
+          <label for="modelSelect" data-i18n="modelLabel">직접 API 모델 선택</label>
+          <input id="modelSearch" class="input" type="search" data-i18n-placeholder="modelSearchPlaceholder" placeholder="모델 검색 (예: sonnet, gpt-5.6, gemini, deepseek)">
+          <select id="modelSelect" class="select"></select>
+          <div id="quickModels" class="chip-row" aria-label="Quick model presets"></div>
+        </div>
+
+        <div id="selectedModelMeta" class="meta-strip"></div>
+
+        <div class="field">
+          <span class="field-label" data-i18n="presetLabel">사용량 프리셋</span>
+          <div id="usagePresets" class="chip-row">
+            <button type="button" class="chip" data-preset="light" data-i18n="presetLight">가벼움 (주말/취미)</button>
+            <button type="button" class="chip active" data-preset="daily" data-i18n="presetDaily">일상 개발 (풀타임)</button>
+            <button type="button" class="chip" data-preset="heavy" data-i18n="presetHeavy">에이전트 헤비 (루프)</button>
+          </div>
+        </div>
+
+        <div class="slider-grid">
+          <div class="field">
+            <div class="label-row">
+              <label for="daysPerMonth" data-i18n="daysLabel">월 작업일</label>
+              <strong class="mono"><span id="daysVal">22</span><span data-i18n="daysUnit">일</span></strong>
+            </div>
+            <input id="daysPerMonth" type="range" min="1" max="31" step="1" value="22">
+          </div>
+
+          <div class="field">
+            <div class="label-row">
+              <label for="turnsPerDay" data-i18n="turnsLabel">하루 에이전트 턴</label>
+              <strong class="mono"><span id="turnsVal">40</span></strong>
+            </div>
+            <input id="turnsPerDay" type="range" min="1" max="250" step="1" value="40">
+          </div>
+
+          <div class="field">
+            <div class="label-row">
+              <label for="inputTokens" data-i18n="inputTokLabel">턴당 신규 입력 토큰</label>
+              <strong class="mono"><span id="inputTokVal">4,000</span></strong>
+            </div>
+            <input id="inputTokens" type="range" min="500" max="60000" step="500" value="4000">
+          </div>
+
+          <div class="field">
+            <div class="label-row">
+              <label for="cachedTokens" data-i18n="cachedTokLabel">턴당 캐시 읽기 토큰</label>
+              <strong class="mono"><span id="cachedTokVal">28,000</span></strong>
+            </div>
+            <input id="cachedTokens" type="range" min="0" max="200000" step="1000" value="28000">
+          </div>
+
+          <div class="field">
+            <div class="label-row">
+              <label for="outputTokens" data-i18n="outputTokLabel">턴당 출력 토큰</label>
+              <strong class="mono"><span id="outputTokVal">1,200</span></strong>
+            </div>
+            <input id="outputTokens" type="range" min="100" max="16000" step="100" value="1200">
+          </div>
+        </div>
+
+        <div class="options-row">
+          <label class="checkbox-label">
+            <input id="useCacheWrite" type="checkbox" checked>
+            <span data-i18n="cacheWriteLabel">신규 입력에 캐시 쓰기 단가 적용</span>
+          </label>
+          <div class="currency-group">
+            <button id="curUsd" class="chip active" type="button">USD $</button>
+            <button id="curKrw" class="chip" type="button">KRW ₩</button>
+            <input id="fxRate" class="input fx-input mono" type="number" min="500" max="3000" step="10" value="1400" title="USD/KRW estimate">
+          </div>
+        </div>
+        <p class="hint" data-i18n="fxHint">KRW 환율은 사용자 수정 가능 추정치이며 실시간 환율이 아닙니다.</p>
+      </div>
+
+      <div class="card results-card">
+        <div class="card-head">
+          <h2 data-i18n="resultsHeading">2. 월 예상 비용 &amp; 판정</h2>
+          <button id="exportCsvBtn" class="btn-secondary" type="button" data-i18n="exportBtn">CSV 내보내기</button>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi kpi-primary">
+            <span class="kpi-label" data-i18n="kpiMonthly">예상 월 API 비용</span>
+            <strong id="kpiMonthlyCost" class="kpi-val mono">$0.00</strong>
+            <span id="kpiMonthlySub" class="kpi-sub mono"></span>
+          </div>
+          <div class="kpi">
+            <span class="kpi-label" data-i18n="kpiTurn">턴당 단가</span>
+            <strong id="kpiTurnCost" class="kpi-val mono">$0.0000</strong>
+            <span id="kpiTurnsTotal" class="kpi-sub mono"></span>
+          </div>
+          <div class="kpi">
+            <span class="kpi-label" data-i18n="kpiCacheSave">캐시 절감액</span>
+            <strong id="kpiCacheSaving" class="kpi-val mono text-good">$0.00</strong>
+            <span id="kpiCachePct" class="kpi-sub mono"></span>
+          </div>
+        </div>
+
+        <div id="breakdownBar" class="breakdown-bar" aria-label="Cost breakdown"></div>
+        <div id="breakdownLegend" class="legend-row"></div>
+
+        <div id="verdictBox" class="verdict-box"></div>
+
+        <h3 class="section-sub" data-i18n="plansHeading">구독 요금제별 손익분기 비교</h3>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th data-i18n="thPlan">요금제</th>
+                <th class="num" data-i18n="thMonthly">월 요금</th>
+                <th class="num" data-i18n="thDiff">API 대비</th>
+                <th class="num" data-i18n="thBreakeven">손익분기 (턴/일)</th>
+                <th data-i18n="thStatus">판정</th>
+              </tr>
+            </thead>
+            <tbody id="plansBody"></tbody>
+          </table>
+        </div>
+        <p id="plansNote" class="hint"></p>
+      </div>
+    </section>
+
+    <section class="grid-secondary">
+      <div class="card">
+        <div class="card-head">
+          <h2 data-i18n="altHeading">3. 동일 사용량 기준 더 저렴한 대안 TOP 6</h2>
+          <span class="hint-inline" data-i18n="altHint">최소 128k 컨텍스트 유료 모델 기준</span>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th data-i18n="thModel">모델</th>
+                <th class="num" data-i18n="thCtx">컨텍스트</th>
+                <th class="num" data-i18n="thEstMonthly">월 예상</th>
+                <th class="num" data-i18n="thSavings">현재 대비</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="alternativesBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <h2 data-i18n="changelogHeading">4. 일일 가격 변동 트래커</h2>
+          <span id="snapshotCountBadge" class="badge badge-muted"></span>
+        </div>
+        <div id="changelogBox" class="changelog-list"></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head table-controls-head">
+        <div>
+          <h2 data-i18n="explorerHeading">5. 전체 모델 가격 탐색기</h2>
+          <p class="hint" data-i18n="explorerSub">클릭하면 위 계산기에 즉시 반영됩니다. 혼합 단가는 현재 입력한 캐시 비중 기준입니다.</p>
+        </div>
+        <div class="explorer-filters">
+          <input id="tableSearch" class="input" type="search" data-i18n-placeholder="tableSearchPlaceholder" placeholder="프로바이더 또는 모델 필터">
+          <select id="providerFilter" class="select select-compact"></select>
+          <select id="sortSelect" class="select select-compact">
+            <option value="monthly_asc" data-i18n="sortMonthlyAsc">월 예상 낮은순</option>
+            <option value="monthly_desc" data-i18n="sortMonthlyDesc">월 예상 높은순</option>
+            <option value="prompt_asc" data-i18n="sortPromptAsc">입력 단가 낮은순</option>
+            <option value="output_asc" data-i18n="sortOutputAsc">출력 단가 낮은순</option>
+            <option value="ctx_desc" data-i18n="sortCtxDesc">컨텍스트 큰순</option>
+          </select>
+        </div>
+      </div>
+      <div class="table-wrap table-scroll">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th data-i18n="thModel">모델</th>
+              <th class="num" data-i18n="thCtx">컨텍스트</th>
+              <th class="num" data-i18n="thIn1m">입력 /1M</th>
+              <th class="num" data-i18n="thOut1m">출력 /1M</th>
+              <th class="num" data-i18n="thCacheRead">캐시 읽기 /1M</th>
+              <th class="num" data-i18n="thEstMonthly">월 예상</th>
+            </tr>
+          </thead>
+          <tbody id="explorerBody"></tbody>
+        </table>
+      </div>
+      <p id="explorerCount" class="hint"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p data-i18n="footerNote">데이터 출처: OpenRouter 공개 API (무인증) 및 각 공식 구독 요금제 페이지. 실제 과금은 도구별 시스템 프롬프트·도구 호출 오버헤드에 따라 달라질 수 있습니다.</p>
+      <p class="mono muted">ai-coding-breakeven · static zero-cost MVP</p>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

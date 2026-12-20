@@ -1,0 +1,19 @@
+{
+  "updated_at": "2026-12-20T22:40:26+09:00",
+  "source": "https://openrouter.ai/api/v1/models",
+  "total_snapshots": 1,
+  "entries": [
+    {
+      "date": "2026-12-20",
+      "compared_to": null,
+      "baseline": true,
+      "model_count": 470,
+      "added_count": 0,
+      "removed_count": 0,
+      "price_change_count": 0,
+      "added": [],
+      "removed": [],
+      "price_changes": []
+    }
+  ]
+}
