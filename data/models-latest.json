@@ -1,7 +1,7 @@
 {
   "source": "https://openrouter.ai/api/v1/models",
-  "snapshot_date": "2026-12-22",
-  "fetched_at": "2026-12-22T11:13:03+09:00",
+  "snapshot_date": "2026-12-23",
+  "fetched_at": "2026-12-23T11:12:23+09:00",
   "model_count": 479,
   "models": [
     {
@@ -86,8 +86,8 @@
       "name": "Amazon Ergo (batch)",
       "provider": "amazon",
       "context_length": 1048576,
-      "prompt_per_1m": 0.45,
-      "completion_per_1m": 1.35,
+      "prompt_per_1m": 0.448,
+      "completion_per_1m": 1.357,
       "cache_read_per_1m": 0.015,
       "cache_write_per_1m": null,
       "created": 1796147413
@@ -445,6 +445,17 @@
       "created": 1797877359
     },
     {
+      "id": "anthropic/claude-opus-5.6:batch",
+      "name": "Anthropic: Claude Opus 5.6 (batch)",
+      "provider": "anthropic",
+      "context_length": 1000000,
+      "prompt_per_1m": 2.0,
+      "completion_per_1m": 10.0,
+      "cache_read_per_1m": 0.1,
+      "cache_write_per_1m": 2.5,
+      "created": 1797877359
+    },
+    {
       "id": "anthropic/claude-opus-5:batch",
       "name": "Anthropic: Claude Opus 5 (batch)",
       "provider": "anthropic",
@@ -530,6 +541,17 @@
       "completion_per_1m": 10.0,
       "cache_read_per_1m": 0.1,
       "cache_write_per_1m": 2.5,
+      "created": 1797877358
+    },
+    {
+      "id": "anthropic/claude-sonnet-5.6:batch",
+      "name": "Anthropic: Claude Sonnet 5.6 (batch)",
+      "provider": "anthropic",
+      "context_length": 1000000,
+      "prompt_per_1m": 1.0,
+      "completion_per_1m": 5.0,
+      "cache_read_per_1m": 0.05,
+      "cache_write_per_1m": 1.25,
       "created": 1797877358
     },
     {
@@ -869,7 +891,7 @@
       "context_length": 1048576,
       "prompt_per_1m": 0.034,
       "completion_per_1m": 0.46,
-      "cache_read_per_1m": 0.009,
+      "cache_read_per_1m": 0.012,
       "cache_write_per_1m": null,
       "created": 1797250980
     },
@@ -878,8 +900,8 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "provider": "deepseek",
       "context_length": 1048576,
-      "prompt_per_1m": 0.045,
-      "completion_per_1m": 0.196,
+      "prompt_per_1m": 0.039,
+      "completion_per_1m": 0.149,
       "cache_read_per_1m": 0.002,
       "cache_write_per_1m": null,
       "created": 1797250980
@@ -1369,6 +1391,17 @@
       "created": 1796749366
     },
     {
+      "id": "google/gemini-nano-banana-3:batch",
+      "name": "Google: Nano Banana 3 (batch)",
+      "provider": "google",
+      "context_length": 131072,
+      "prompt_per_1m": 0.75,
+      "completion_per_1m": 3.75,
+      "cache_read_per_1m": 0.075,
+      "cache_write_per_1m": 0.0,
+      "created": 1796749366
+    },
+    {
       "id": "google/gemini-omni-1.1-flash",
       "name": "Google: Gemini Omni 1.1 Flash",
       "provider": "google",
@@ -1556,17 +1589,6 @@
       "created": 1788206780
     },
     {
-      "id": "inclusionai/ling-3.0-flash",
-      "name": "inclusionAI: Ling 3.0 Flash",
-      "provider": "inclusionai",
-      "context_length": 262144,
-      "prompt_per_1m": 0.021,
-      "completion_per_1m": 0.063,
-      "cache_read_per_1m": 0.0042,
-      "cache_write_per_1m": null,
-      "created": 1784818580
-    },
-    {
       "id": "inclusionai/ling-3.1-flash",
       "name": "inclusionAI: Ling 3.1 Flash",
       "provider": "inclusionai",
@@ -1695,7 +1717,7 @@
       "prompt_per_1m": 0.1,
       "completion_per_1m": 0.5,
       "cache_read_per_1m": 0.004,
-      "cache_write_per_1m": null,
+      "cache_write_per_1m": 0.125,
       "created": 1794247648
     },
     {
@@ -2337,28 +2359,6 @@
       "created": 1797504610
     },
     {
-      "id": "nousresearch/hermes-4-405b",
-      "name": "Nous: Hermes 4 405B",
-      "provider": "nousresearch",
-      "context_length": 131072,
-      "prompt_per_1m": 1.0,
-      "completion_per_1m": 3.0,
-      "cache_read_per_1m": 0.2,
-      "cache_write_per_1m": null,
-      "created": 1756235463
-    },
-    {
-      "id": "nvidia/nemotron-3-nano-30b-a3b",
-      "name": "NVIDIA: Nemotron 3 Nano 30B A3B",
-      "provider": "nvidia",
-      "context_length": 262144,
-      "prompt_per_1m": 0.06,
-      "completion_per_1m": 0.24,
-      "cache_read_per_1m": 0.012,
-      "cache_write_per_1m": null,
-      "created": 1765731275
-    },
-    {
       "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
       "name": "NVIDIA: Nemotron 3 Nano Omni (free)",
       "provider": "nvidia",
@@ -2957,10 +2957,10 @@
       "name": "OpenAI: GPT-5.6 Sol",
       "provider": "openai",
       "context_length": 1050000,
-      "prompt_per_1m": 5.0,
-      "completion_per_1m": 30.0,
-      "cache_read_per_1m": 0.5,
-      "cache_write_per_1m": 6.25,
+      "prompt_per_1m": 5.5,
+      "completion_per_1m": 33.0,
+      "cache_read_per_1m": 0.55,
+      "cache_write_per_1m": 6.875,
       "created": 1783590850
     },
     {
@@ -3492,6 +3492,17 @@
       "created": 1793207893
     },
     {
+      "id": "particle-ai/particle-1:free",
+      "name": "Particle AI: Particle-1 (free)",
+      "provider": "particle-ai",
+      "context_length": 1048576,
+      "prompt_per_1m": 0.0,
+      "completion_per_1m": 0.0,
+      "cache_read_per_1m": null,
+      "cache_write_per_1m": null,
+      "created": 1793207893
+    },
+    {
       "id": "perceptron/perceptron-mk1",
       "name": "Perceptron: Perceptron Mk1",
       "provider": "perceptron",
@@ -3760,9 +3771,9 @@
       "name": "Qwen: Qwen3 Next 80B A3B Instruct",
       "provider": "qwen",
       "context_length": 262144,
-      "prompt_per_1m": 0.1,
+      "prompt_per_1m": 0.09,
       "completion_per_1m": 1.1,
-      "cache_read_per_1m": 0.07,
+      "cache_read_per_1m": null,
       "cache_write_per_1m": null,
       "created": 1757612213
     },
@@ -3837,9 +3848,9 @@
       "name": "Qwen: Qwen3.5-35B-A3B",
       "provider": "qwen",
       "context_length": 262144,
-      "prompt_per_1m": 0.065,
-      "completion_per_1m": 0.75,
-      "cache_read_per_1m": 0.0325,
+      "prompt_per_1m": 0.15,
+      "completion_per_1m": 1.0,
+      "cache_read_per_1m": 0.05,
       "cache_write_per_1m": null,
       "created": 1772053822
     },
@@ -4304,17 +4315,6 @@
       "cache_read_per_1m": null,
       "cache_write_per_1m": null,
       "created": 1791893360
-    },
-    {
-      "id": "scaledown/toolcall-fast:free",
-      "name": "ScaleDown: Toolcall Fast (free)",
-      "provider": "scaledown",
-      "context_length": 100000,
-      "prompt_per_1m": 0.0,
-      "completion_per_1m": 0.0,
-      "cache_read_per_1m": null,
-      "cache_write_per_1m": null,
-      "created": 1797356898
     },
     {
       "id": "scaledown/toolcall:free",
@@ -5005,7 +5005,7 @@
       "context_length": 1048576,
       "prompt_per_1m": 0.034,
       "completion_per_1m": 0.46,
-      "cache_read_per_1m": 0.009,
+      "cache_read_per_1m": 0.012,
       "cache_write_per_1m": null,
       "created": 1789399150
     },
