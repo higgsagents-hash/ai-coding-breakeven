@@ -1,8 +1,324 @@
 {
-  "updated_at": "2026-12-23T11:12:23+09:00",
+  "updated_at": "2026-12-24T11:14:31+09:00",
   "source": "https://openrouter.ai/api/v1/models",
-  "total_snapshots": 4,
+  "total_snapshots": 5,
   "entries": [
+    {
+      "date": "2026-12-24",
+      "added_count": 1,
+      "removed_count": 0,
+      "price_change_count": 19,
+      "added": [
+        {
+          "id": "scaledown/toolcall-fast",
+          "name": "ScaleDown: Toolcall Fast",
+          "prompt_per_1m": 0.04,
+          "completion_per_1m": 0.0
+        }
+      ],
+      "removed": [],
+      "price_changes": [
+        {
+          "id": "amazon/ergo-1.0:batch",
+          "name": "Amazon Ergo (batch)",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.448,
+              "new": 0.485
+            },
+            "completion_per_1m": {
+              "old": 1.357,
+              "new": 1.466
+            }
+          }
+        },
+        {
+          "id": "deepseek/deepseek-v4-flash-vision-exp",
+          "name": "DeepSeek: DeepSeek V4 Flash Vision Exp",
+          "changes": {
+            "cache_read_per_1m": {
+              "old": 0.00686,
+              "new": 0.0069
+            }
+          }
+        },
+        {
+          "id": "deepseek/deepseek-v4-pro",
+          "name": "DeepSeek: DeepSeek V4 Pro 0423",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.888188,
+              "new": 0.89
+            },
+            "completion_per_1m": {
+              "old": 1.5082,
+              "new": 1.5016
+            }
+          }
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1017",
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+          "changes": {
+            "cache_read_per_1m": {
+              "old": 0.00294,
+              "new": 0.0029
+            }
+          }
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.3,
+              "new": 0.21
+            },
+            "completion_per_1m": {
+              "old": 1.2,
+              "new": 1.1
+            },
+            "cache_read_per_1m": {
+              "old": 0.006,
+              "new": 0.0021
+            }
+          }
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.034,
+              "new": 0.012
+            },
+            "completion_per_1m": {
+              "old": 0.46,
+              "new": 0.12
+            },
+            "cache_read_per_1m": {
+              "old": 0.012,
+              "new": 0.01
+            }
+          }
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.039,
+              "new": 0.035
+            },
+            "completion_per_1m": {
+              "old": 0.149,
+              "new": 0.133
+            },
+            "cache_read_per_1m": {
+              "old": 0.002,
+              "new": 0.001
+            }
+          }
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214:tee",
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.55,
+              "new": 0.21
+            },
+            "completion_per_1m": {
+              "old": 1.4,
+              "new": 1.1
+            },
+            "cache_read_per_1m": {
+              "old": 0.077,
+              "new": 0.0021
+            }
+          }
+        },
+        {
+          "id": "google/gemma-3-4b-it",
+          "name": "Google: Gemma 3 4B",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.04,
+              "new": 0.05
+            },
+            "completion_per_1m": {
+              "old": 0.05,
+              "new": 0.1
+            },
+            "cache_read_per_1m": {
+              "old": 0.02,
+              "new": null
+            }
+          }
+        },
+        {
+          "id": "juice/juice-1",
+          "name": "MagicPath: Juice 1",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 3.2,
+              "new": 4.0
+            },
+            "completion_per_1m": {
+              "old": 17.6,
+              "new": 22.0
+            }
+          }
+        },
+        {
+          "id": "meta/muse-ember",
+          "name": "Meta: Muse Ember",
+          "changes": {
+            "cache_write_per_1m": {
+              "old": 0.125,
+              "new": null
+            }
+          }
+        },
+        {
+          "id": "moonshotai/kimi-k3.1-pro",
+          "name": "MoonshotAI: Kimi K3.1 Pro",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.2298,
+              "new": 0.3
+            },
+            "completion_per_1m": {
+              "old": 8.991,
+              "new": 8.0
+            },
+            "cache_read_per_1m": {
+              "old": 0.17205,
+              "new": 0.15
+            }
+          }
+        },
+        {
+          "id": "nvidia/nemotron-3-ultra-550b-a55b",
+          "name": "NVIDIA: Nemotron 3 Ultra",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.3,
+              "new": 0.25
+            },
+            "completion_per_1m": {
+              "old": 1.2,
+              "new": 2.0
+            },
+            "cache_read_per_1m": {
+              "old": 0.06,
+              "new": 0.1
+            }
+          }
+        },
+        {
+          "id": "qwen/qwen3.5-35b-a3b",
+          "name": "Qwen: Qwen3.5-35B-A3B",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.15,
+              "new": 0.14
+            }
+          }
+        },
+        {
+          "id": "z-ai/glm-5.3-flash",
+          "name": "Z.ai: GLM 5.3 Flash",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.11,
+              "new": 0.075
+            },
+            "completion_per_1m": {
+              "old": 0.6,
+              "new": 0.25
+            },
+            "cache_read_per_1m": {
+              "old": 0.02,
+              "new": 0.015
+            }
+          }
+        },
+        {
+          "id": "~deepseek/deepseek-flash-latest",
+          "name": "DeepSeek: DeepSeek Flash Latest",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.034,
+              "new": 0.012
+            },
+            "completion_per_1m": {
+              "old": 0.46,
+              "new": 0.12
+            },
+            "cache_read_per_1m": {
+              "old": 0.012,
+              "new": 0.01
+            }
+          }
+        },
+        {
+          "id": "~deepseek/deepseek-flash-latest:tee",
+          "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.55,
+              "new": 0.21
+            },
+            "completion_per_1m": {
+              "old": 1.4,
+              "new": 1.1
+            },
+            "cache_read_per_1m": {
+              "old": 0.077,
+              "new": 0.0021
+            }
+          }
+        },
+        {
+          "id": "~moonshotai/kimi-pro-latest",
+          "name": "MoonshotAI: Kimi Pro Latest",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.2298,
+              "new": 0.3
+            },
+            "completion_per_1m": {
+              "old": 8.991,
+              "new": 8.0
+            },
+            "cache_read_per_1m": {
+              "old": 0.17205,
+              "new": 0.15
+            }
+          }
+        },
+        {
+          "id": "~z-ai/glm-flash-latest",
+          "name": "Z.ai: GLM Flash Latest",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.11,
+              "new": 0.075
+            },
+            "completion_per_1m": {
+              "old": 0.6,
+              "new": 0.25
+            },
+            "cache_read_per_1m": {
+              "old": 0.02,
+              "new": 0.015
+            }
+          }
+        }
+      ],
+      "compared_to": "2026-12-23"
+    },
     {
       "date": "2026-12-23",
       "added_count": 4,
