@@ -1,8 +1,196 @@
 {
-  "updated_at": "2026-12-25T11:13:31+09:00",
+  "updated_at": "2026-12-26T11:06:24+09:00",
   "source": "https://openrouter.ai/api/v1/models",
-  "total_snapshots": 6,
+  "total_snapshots": 7,
   "entries": [
+    {
+      "date": "2026-12-26",
+      "added_count": 1,
+      "removed_count": 0,
+      "price_change_count": 11,
+      "added": [
+        {
+          "id": "moonshotai/kimi-k3.2-flash",
+          "name": "MoonshotAI: Kimi K3.2 Flash",
+          "prompt_per_1m": 0.3,
+          "completion_per_1m": 1.2
+        }
+      ],
+      "removed": [],
+      "price_changes": [
+        {
+          "id": "deepseek/deepseek-v4.1-flash",
+          "name": "DeepSeek: DeepSeek V4.1 Flash",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.13,
+              "new": 0.05
+            },
+            "completion_per_1m": {
+              "old": 0.59,
+              "new": 0.24
+            },
+            "cache_read_per_1m": {
+              "old": 0.002,
+              "new": 0.018
+            }
+          }
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1017",
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.098,
+              "new": 0.045
+            },
+            "completion_per_1m": {
+              "old": 0.294,
+              "new": 0.25
+            },
+            "cache_read_per_1m": {
+              "old": 0.0029,
+              "new": 0.0025
+            }
+          }
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.01,
+              "new": 0.02
+            },
+            "completion_per_1m": {
+              "old": 0.12,
+              "new": 0.1
+            },
+            "cache_read_per_1m": {
+              "old": 0.09,
+              "new": 0.018
+            }
+          }
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.025,
+              "new": 0.026
+            },
+            "completion_per_1m": {
+              "old": 0.15,
+              "new": 0.151
+            }
+          }
+        },
+        {
+          "id": "google/gemma-4-26b-a4b-it",
+          "name": "Google: Gemma 4 26B A4B",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.06375,
+              "new": 0.05625
+            },
+            "completion_per_1m": {
+              "old": 0.19125,
+              "new": 0.16875
+            },
+            "cache_read_per_1m": {
+              "old": 0.031875,
+              "new": 0.028125
+            }
+          }
+        },
+        {
+          "id": "google/gemma-4-31b-it",
+          "name": "Google: Gemma 4 31B",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.2,
+              "new": 0.089
+            },
+            "completion_per_1m": {
+              "old": 0.4,
+              "new": 0.148
+            },
+            "cache_read_per_1m": {
+              "old": null,
+              "new": 0.044
+            }
+          }
+        },
+        {
+          "id": "qwen/qwen3.5-397b-a17b",
+          "name": "Qwen: Qwen3.5 397B A17B",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.45,
+              "new": 0.5
+            },
+            "completion_per_1m": {
+              "old": 3.0,
+              "new": 3.6
+            },
+            "cache_read_per_1m": {
+              "old": 0.22,
+              "new": 0.3
+            }
+          }
+        },
+        {
+          "id": "qwen/qwen3.5-plus-20260420",
+          "name": "Qwen: Qwen3.5 Plus 2026-04-20",
+          "changes": {
+            "cache_read_per_1m": {
+              "old": null,
+              "new": 0.03
+            }
+          }
+        },
+        {
+          "id": "qwen/qwen3.6-flash",
+          "name": "Qwen: Qwen3.6 Flash",
+          "changes": {
+            "cache_read_per_1m": {
+              "old": null,
+              "new": 0.01875
+            }
+          }
+        },
+        {
+          "id": "qwen/qwen3.6-plus",
+          "name": "Qwen: Qwen3.6 Plus",
+          "changes": {
+            "cache_read_per_1m": {
+              "old": null,
+              "new": 0.0325
+            }
+          }
+        },
+        {
+          "id": "~deepseek/deepseek-flash-latest",
+          "name": "DeepSeek: DeepSeek Flash Latest",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.01,
+              "new": 0.02
+            },
+            "completion_per_1m": {
+              "old": 0.12,
+              "new": 0.1
+            },
+            "cache_read_per_1m": {
+              "old": 0.09,
+              "new": 0.018
+            }
+          }
+        }
+      ],
+      "compared_to": "2026-12-25"
+    },
     {
       "date": "2026-12-25",
       "added_count": 1,

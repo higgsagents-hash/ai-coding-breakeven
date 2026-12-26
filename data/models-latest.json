@@ -1,8 +1,8 @@
 {
   "source": "https://openrouter.ai/api/v1/models",
-  "snapshot_date": "2026-12-25",
-  "fetched_at": "2026-12-25T11:13:31+09:00",
-  "model_count": 480,
+  "snapshot_date": "2026-12-26",
+  "fetched_at": "2026-12-26T11:06:24+09:00",
+  "model_count": 481,
   "models": [
     {
       "id": "aion-labs/aion-2.0",
@@ -845,9 +845,9 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash",
       "provider": "deepseek",
       "context_length": 1048576,
-      "prompt_per_1m": 0.13,
-      "completion_per_1m": 0.59,
-      "cache_read_per_1m": 0.002,
+      "prompt_per_1m": 0.05,
+      "completion_per_1m": 0.24,
+      "cache_read_per_1m": 0.018,
       "cache_write_per_1m": null,
       "created": 1789021285
     },
@@ -856,9 +856,9 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
       "provider": "deepseek",
       "context_length": 1048576,
-      "prompt_per_1m": 0.098,
-      "completion_per_1m": 0.294,
-      "cache_read_per_1m": 0.0029,
+      "prompt_per_1m": 0.045,
+      "completion_per_1m": 0.25,
+      "cache_read_per_1m": 0.0025,
       "cache_write_per_1m": null,
       "created": 1792225624
     },
@@ -889,9 +889,9 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "provider": "deepseek",
       "context_length": 1048576,
-      "prompt_per_1m": 0.01,
-      "completion_per_1m": 0.12,
-      "cache_read_per_1m": 0.09,
+      "prompt_per_1m": 0.02,
+      "completion_per_1m": 0.1,
+      "cache_read_per_1m": 0.018,
       "cache_write_per_1m": null,
       "created": 1797250980
     },
@@ -900,8 +900,8 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "provider": "deepseek",
       "context_length": 1048576,
-      "prompt_per_1m": 0.025,
-      "completion_per_1m": 0.15,
+      "prompt_per_1m": 0.026,
+      "completion_per_1m": 0.151,
       "cache_read_per_1m": 0.001,
       "cache_write_per_1m": null,
       "created": 1797250980
@@ -1472,9 +1472,9 @@
       "name": "Google: Gemma 4 26B A4B",
       "provider": "google",
       "context_length": 262144,
-      "prompt_per_1m": 0.06375,
-      "completion_per_1m": 0.19125,
-      "cache_read_per_1m": 0.031875,
+      "prompt_per_1m": 0.05625,
+      "completion_per_1m": 0.16875,
+      "cache_read_per_1m": 0.028125,
       "cache_write_per_1m": null,
       "created": 1775227989
     },
@@ -1505,9 +1505,9 @@
       "name": "Google: Gemma 4 31B",
       "provider": "google",
       "context_length": 262144,
-      "prompt_per_1m": 0.2,
-      "completion_per_1m": 0.4,
-      "cache_read_per_1m": null,
+      "prompt_per_1m": 0.089,
+      "completion_per_1m": 0.148,
+      "cache_read_per_1m": 0.044,
       "cache_write_per_1m": null,
       "created": 1775148486
     },
@@ -2280,6 +2280,17 @@
       "cache_read_per_1m": 0.4,
       "cache_write_per_1m": null,
       "created": 1792778188
+    },
+    {
+      "id": "moonshotai/kimi-k3.2-flash",
+      "name": "MoonshotAI: Kimi K3.2 Flash",
+      "provider": "moonshotai",
+      "context_length": 1048576,
+      "prompt_per_1m": 0.3,
+      "completion_per_1m": 1.2,
+      "cache_read_per_1m": 0.006,
+      "cache_write_per_1m": null,
+      "created": 1798207066
     },
     {
       "id": "moonshotai/kimi-k3:batch",
@@ -3859,9 +3870,9 @@
       "name": "Qwen: Qwen3.5 397B A17B",
       "provider": "qwen",
       "context_length": 262144,
-      "prompt_per_1m": 0.45,
-      "completion_per_1m": 3.0,
-      "cache_read_per_1m": 0.22,
+      "prompt_per_1m": 0.5,
+      "completion_per_1m": 3.6,
+      "cache_read_per_1m": 0.3,
       "cache_write_per_1m": null,
       "created": 1771223018
     },
@@ -3905,7 +3916,7 @@
       "context_length": 1000000,
       "prompt_per_1m": 0.3,
       "completion_per_1m": 1.8,
-      "cache_read_per_1m": null,
+      "cache_read_per_1m": 0.03,
       "cache_write_per_1m": 0.375,
       "created": 1777261368
     },
@@ -3949,7 +3960,7 @@
       "context_length": 1000000,
       "prompt_per_1m": 0.1875,
       "completion_per_1m": 1.125,
-      "cache_read_per_1m": null,
+      "cache_read_per_1m": 0.01875,
       "cache_write_per_1m": 0.234375,
       "created": 1777261362
     },
@@ -3960,7 +3971,7 @@
       "context_length": 1000000,
       "prompt_per_1m": 0.325,
       "completion_per_1m": 1.95,
-      "cache_read_per_1m": null,
+      "cache_read_per_1m": 0.0325,
       "cache_write_per_1m": 0.40625,
       "created": 1775133557
     },
@@ -5014,9 +5025,9 @@
       "name": "DeepSeek: DeepSeek Flash Latest",
       "provider": "~deepseek",
       "context_length": 1048576,
-      "prompt_per_1m": 0.01,
-      "completion_per_1m": 0.12,
-      "cache_read_per_1m": 0.09,
+      "prompt_per_1m": 0.02,
+      "completion_per_1m": 0.1,
+      "cache_read_per_1m": 0.018,
       "cache_write_per_1m": null,
       "created": 1789399150
     },
