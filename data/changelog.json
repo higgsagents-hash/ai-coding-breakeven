@@ -1,8 +1,217 @@
 {
-  "updated_at": "2026-12-26T11:06:24+09:00",
+  "updated_at": "2026-12-27T11:06:36+09:00",
   "source": "https://openrouter.ai/api/v1/models",
-  "total_snapshots": 7,
+  "total_snapshots": 8,
   "entries": [
+    {
+      "date": "2026-12-27",
+      "added_count": 7,
+      "removed_count": 2,
+      "price_change_count": 9,
+      "added": [
+        {
+          "id": "deepseek/deepseek-v3.2:tee",
+          "name": "DeepSeek: DeepSeek V3.2 (TEE)",
+          "prompt_per_1m": 0.26,
+          "completion_per_1m": 0.42
+        },
+        {
+          "id": "mistralai/mistral-nemo:tee",
+          "name": "Mistral: Mistral Nemo (TEE)",
+          "prompt_per_1m": 0.03,
+          "completion_per_1m": 0.03
+        },
+        {
+          "id": "openai/gpt-oss-120b:tee",
+          "name": "OpenAI: gpt-oss-120b (TEE)",
+          "prompt_per_1m": 0.09,
+          "completion_per_1m": 0.36
+        },
+        {
+          "id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+          "name": "Qwen: Qwen3 30B A3B Instruct 2507 (TEE)",
+          "prompt_per_1m": 0.1,
+          "completion_per_1m": 0.32
+        },
+        {
+          "id": "qwen/qwen3-coder-next:tee",
+          "name": "Qwen: Qwen3 Coder Next (TEE)",
+          "prompt_per_1m": 0.11,
+          "completion_per_1m": 0.8
+        },
+        {
+          "id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+          "name": "Qwen: Qwen3 VL 30B A3B Instruct (TEE)",
+          "prompt_per_1m": 0.17,
+          "completion_per_1m": 0.65
+        },
+        {
+          "id": "tencent/hy4.1-flash:tee",
+          "name": "Tencent: Hy4.1 flash (TEE)",
+          "prompt_per_1m": 0.15,
+          "completion_per_1m": 0.6
+        }
+      ],
+      "removed": [
+        {
+          "id": "moonshotai/kimi-k3:tee",
+          "name": "MoonshotAI: Kimi K3 (TEE)"
+        },
+        {
+          "id": "~moonshotai/kimi-latest:tee",
+          "name": "MoonshotAI: Kimi Latest (TEE)"
+        }
+      ],
+      "price_changes": [
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1017",
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.045,
+              "new": 0.04
+            },
+            "completion_per_1m": {
+              "old": 0.25,
+              "new": 0.3
+            },
+            "cache_read_per_1m": {
+              "old": 0.0025,
+              "new": 0.0111
+            }
+          }
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.21,
+              "new": 0.3
+            },
+            "completion_per_1m": {
+              "old": 1.1,
+              "new": 1.2
+            },
+            "cache_read_per_1m": {
+              "old": 0.0021,
+              "new": 0.006
+            }
+          }
+        },
+        {
+          "id": "google/gemma-3-27b-it",
+          "name": "Google: Gemma 3 27B",
+          "changes": {
+            "completion_per_1m": {
+              "old": 0.16,
+              "new": 0.45
+            },
+            "cache_read_per_1m": {
+              "old": null,
+              "new": 0.04
+            }
+          }
+        },
+        {
+          "id": "google/gemma-4-31b-it",
+          "name": "Google: Gemma 4 31B",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.089,
+              "new": 0.069
+            },
+            "completion_per_1m": {
+              "old": 0.148,
+              "new": 0.116
+            },
+            "cache_read_per_1m": {
+              "old": 0.044,
+              "new": 0.034
+            }
+          }
+        },
+        {
+          "id": "mistralai/mistral-large-2512",
+          "name": "Mistral: Mistral Large 3 2512",
+          "changes": {
+            "cache_read_per_1m": {
+              "old": 0.05,
+              "new": null
+            }
+          }
+        },
+        {
+          "id": "moonshotai/kimi-k3.1-pro:tee",
+          "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 4.0,
+              "new": 2.0
+            },
+            "completion_per_1m": {
+              "old": 20.0,
+              "new": 10.0
+            },
+            "cache_read_per_1m": {
+              "old": 0.4,
+              "new": 0.2
+            }
+          }
+        },
+        {
+          "id": "qwen/qwen3-30b-a3b-instruct-2507",
+          "name": "Qwen: Qwen3 30B A3B Instruct 2507",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.1,
+              "new": 0.09
+            },
+            "cache_read_per_1m": {
+              "old": 0.1,
+              "new": null
+            }
+          }
+        },
+        {
+          "id": "qwen/qwen3.8-27b",
+          "name": "Qwen: Qwen3.8 27B",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.06,
+              "new": 0.04
+            },
+            "completion_per_1m": {
+              "old": 1.96,
+              "new": 2.3
+            },
+            "cache_read_per_1m": {
+              "old": 0.059,
+              "new": 0.02
+            }
+          }
+        },
+        {
+          "id": "~moonshotai/kimi-pro-latest:tee",
+          "name": "MoonshotAI: Kimi Pro Latest (TEE)",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 4.0,
+              "new": 2.0
+            },
+            "completion_per_1m": {
+              "old": 20.0,
+              "new": 10.0
+            },
+            "cache_read_per_1m": {
+              "old": 0.4,
+              "new": 0.2
+            }
+          }
+        }
+      ],
+      "compared_to": "2026-12-26"
+    },
     {
       "date": "2026-12-26",
       "added_count": 1,
