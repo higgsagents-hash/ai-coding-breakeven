@@ -1,8 +1,8 @@
 {
   "source": "https://openrouter.ai/api/v1/models",
-  "snapshot_date": "2026-12-28",
-  "fetched_at": "2026-12-28T11:15:55+09:00",
-  "model_count": 487,
+  "snapshot_date": "2026-12-29",
+  "fetched_at": "2026-12-29T12:09:20+09:00",
+  "model_count": 482,
   "models": [
     {
       "id": "aion-labs/aion-2.0",
@@ -299,17 +299,6 @@
       "completion_per_1m": 75.0,
       "cache_read_per_1m": 1.5,
       "cache_write_per_1m": 18.75,
-      "created": 1754411591
-    },
-    {
-      "id": "anthropic/claude-opus-4.1:batch",
-      "name": "Anthropic: Claude Opus 4.1 (batch)",
-      "provider": "anthropic",
-      "context_length": 200000,
-      "prompt_per_1m": 7.5,
-      "completion_per_1m": 37.5,
-      "cache_read_per_1m": 0.75,
-      "cache_write_per_1m": 9.375,
       "created": 1754411591
     },
     {
@@ -867,9 +856,9 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
       "provider": "deepseek",
       "context_length": 1048576,
-      "prompt_per_1m": 0.098,
-      "completion_per_1m": 0.294,
-      "cache_read_per_1m": 0.0029,
+      "prompt_per_1m": 0.04,
+      "completion_per_1m": 0.3,
+      "cache_read_per_1m": 0.0111,
       "cache_write_per_1m": null,
       "created": 1792225624
     },
@@ -984,17 +973,6 @@
       "created": 1753200276
     },
     {
-      "id": "google/gemini-2.5-pro-preview",
-      "name": "Google: Gemini 2.5 Pro Preview 06-05",
-      "provider": "google",
-      "context_length": 1048576,
-      "prompt_per_1m": 1.25,
-      "completion_per_1m": 10.0,
-      "cache_read_per_1m": 0.125,
-      "cache_write_per_1m": 0.375,
-      "created": 1749137257
-    },
-    {
       "id": "google/gemini-3-flash-preview",
       "name": "Google: Gemini 3 Flash Preview",
       "provider": "google",
@@ -1028,17 +1006,6 @@
       "created": 1781754054
     },
     {
-      "id": "google/gemini-3-pro-image-preview",
-      "name": "Google: Nano Banana Pro (Gemini 3 Pro Image Preview)",
-      "provider": "google",
-      "context_length": 65536,
-      "prompt_per_1m": 2.0,
-      "completion_per_1m": 12.0,
-      "cache_read_per_1m": 0.2,
-      "cache_write_per_1m": 0.375,
-      "created": 1763653797
-    },
-    {
       "id": "google/gemini-3.1-flash-image",
       "name": "Google: Nano Banana 2 (Gemini 3.1 Flash Image)",
       "provider": "google",
@@ -1048,17 +1015,6 @@
       "cache_read_per_1m": null,
       "cache_write_per_1m": null,
       "created": 1781754065
-    },
-    {
-      "id": "google/gemini-3.1-flash-image-preview",
-      "name": "Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview)",
-      "provider": "google",
-      "context_length": 65536,
-      "prompt_per_1m": 0.5,
-      "completion_per_1m": 3.0,
-      "cache_read_per_1m": null,
-      "cache_write_per_1m": null,
-      "created": 1772119558
     },
     {
       "id": "google/gemini-3.1-flash-lite",
@@ -1092,17 +1048,6 @@
       "cache_read_per_1m": 0.0125,
       "cache_write_per_1m": 0.0,
       "created": 1782837225
-    },
-    {
-      "id": "google/gemini-3.1-flash-lite-preview",
-      "name": "Google: Gemini 3.1 Flash Lite Preview",
-      "provider": "google",
-      "context_length": 1048576,
-      "prompt_per_1m": 0.25,
-      "completion_per_1m": 1.5,
-      "cache_read_per_1m": 0.025,
-      "cache_write_per_1m": 0.083333,
-      "created": 1772512673
     },
     {
       "id": "google/gemini-3.1-flash-lite:batch",
@@ -1483,9 +1428,9 @@
       "name": "Google: Gemma 4 26B A4B",
       "provider": "google",
       "context_length": 262144,
-      "prompt_per_1m": 0.05625,
-      "completion_per_1m": 0.16875,
-      "cache_read_per_1m": 0.028125,
+      "prompt_per_1m": 0.06375,
+      "completion_per_1m": 0.19125,
+      "cache_read_per_1m": 0.031875,
       "cache_write_per_1m": null,
       "created": 1775227989
     },
@@ -1516,9 +1461,9 @@
       "name": "Google: Gemma 4 31B",
       "provider": "google",
       "context_length": 262144,
-      "prompt_per_1m": 0.069,
-      "completion_per_1m": 0.116,
-      "cache_read_per_1m": 0.034,
+      "prompt_per_1m": 0.08,
+      "completion_per_1m": 0.133,
+      "cache_read_per_1m": 0.04,
       "cache_write_per_1m": null,
       "created": 1775148486
     },
@@ -1604,9 +1549,9 @@
       "name": "inclusionAI: Ling 3.1 Flash",
       "provider": "inclusionai",
       "context_length": 1048576,
-      "prompt_per_1m": 0.075,
-      "completion_per_1m": 0.225,
-      "cache_read_per_1m": 0.015,
+      "prompt_per_1m": 0.4,
+      "completion_per_1m": 1.2,
+      "cache_read_per_1m": 0.08,
       "cache_write_per_1m": null,
       "created": 1790950024
     },
@@ -1747,9 +1692,9 @@
       "name": "Meta: Muse Glimmer 1.5",
       "provider": "meta",
       "context_length": 1048576,
-      "prompt_per_1m": 0.29,
+      "prompt_per_1m": 0.3,
       "completion_per_1m": 1.2,
-      "cache_read_per_1m": 0.039,
+      "cache_read_per_1m": 0.04,
       "cache_write_per_1m": null,
       "created": 1797630757
     },
@@ -3727,9 +3672,9 @@
       "name": "Qwen: Qwen3 235B A22B Instruct 2507",
       "provider": "qwen",
       "context_length": 262144,
-      "prompt_per_1m": 0.14,
-      "completion_per_1m": 0.8,
-      "cache_read_per_1m": 0.05,
+      "prompt_per_1m": 0.09,
+      "completion_per_1m": 0.55,
+      "cache_read_per_1m": null,
       "cache_write_per_1m": null,
       "created": 1753119555
     },
@@ -3793,8 +3738,8 @@
       "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
       "provider": "qwen",
       "context_length": 262144,
-      "prompt_per_1m": 0.15,
-      "completion_per_1m": 0.6,
+      "prompt_per_1m": 0.07,
+      "completion_per_1m": 0.28,
       "cache_read_per_1m": null,
       "cache_write_per_1m": null,
       "created": 1753972379
