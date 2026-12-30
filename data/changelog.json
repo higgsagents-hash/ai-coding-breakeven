@@ -1,8 +1,191 @@
 {
-  "updated_at": "2026-12-29T12:09:20+09:00",
+  "updated_at": "2026-12-30T11:11:12+09:00",
   "source": "https://openrouter.ai/api/v1/models",
-  "total_snapshots": 10,
+  "total_snapshots": 11,
   "entries": [
+    {
+      "date": "2026-12-30",
+      "added_count": 0,
+      "removed_count": 0,
+      "price_change_count": 10,
+      "added": [],
+      "removed": [],
+      "price_changes": [
+        {
+          "id": "amazon/ergo-1.0:batch",
+          "name": "Amazon Ergo (batch)",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.5,
+              "new": 0.467
+            },
+            "completion_per_1m": {
+              "old": 1.337,
+              "new": 1.366
+            }
+          }
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.02,
+              "new": 0.3
+            },
+            "completion_per_1m": {
+              "old": 0.1,
+              "new": 1.2
+            },
+            "cache_read_per_1m": {
+              "old": 0.018,
+              "new": 0.006
+            }
+          }
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.023,
+              "new": 0.038
+            },
+            "cache_read_per_1m": {
+              "old": 0.001,
+              "new": 0.002
+            }
+          }
+        },
+        {
+          "id": "google/gemma-4-31b-it",
+          "name": "Google: Gemma 4 31B",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.08,
+              "new": 0.083
+            },
+            "completion_per_1m": {
+              "old": 0.133,
+              "new": 0.139
+            },
+            "cache_read_per_1m": {
+              "old": 0.04,
+              "new": 0.042
+            }
+          }
+        },
+        {
+          "id": "qwen/qwen4-35b-a3b",
+          "name": "Qwen: Qwen4 35B A3B",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.02,
+              "new": 0.06
+            },
+            "completion_per_1m": {
+              "old": 0.15,
+              "new": 0.36
+            },
+            "cache_read_per_1m": {
+              "old": null,
+              "new": 0.003
+            }
+          }
+        },
+        {
+          "id": "tencent/hy4-flash",
+          "name": "Tencent: Hy4 flash",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.035,
+              "new": 0.05
+            },
+            "completion_per_1m": {
+              "old": 0.1405,
+              "new": 0.2
+            },
+            "cache_read_per_1m": {
+              "old": 0.0015,
+              "new": 0.003
+            }
+          }
+        },
+        {
+          "id": "thinkingmachines/inkling-2-small",
+          "name": "Thinking Machines: Inkling 2 Small",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.15,
+              "new": 0.19
+            },
+            "completion_per_1m": {
+              "old": 0.5,
+              "new": 1.5
+            },
+            "cache_read_per_1m": {
+              "old": 0.03,
+              "new": null
+            }
+          }
+        },
+        {
+          "id": "z-ai/glm-5.2",
+          "name": "Z.ai: GLM 5.2",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.62,
+              "new": 0.065
+            },
+            "completion_per_1m": {
+              "old": 2.42,
+              "new": 5.2
+            },
+            "cache_read_per_1m": {
+              "old": 0.14,
+              "new": 0.055
+            }
+          }
+        },
+        {
+          "id": "z-ai/glm-5.3",
+          "name": "Z.ai: GLM 5.3",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.45,
+              "new": 0.0774
+            },
+            "completion_per_1m": {
+              "old": 2.0,
+              "new": 1.554
+            },
+            "cache_read_per_1m": {
+              "old": 0.0,
+              "new": 0.0765
+            }
+          }
+        },
+        {
+          "id": "~deepseek/deepseek-flash-latest",
+          "name": "DeepSeek: DeepSeek Flash Latest",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.02,
+              "new": 0.3
+            },
+            "completion_per_1m": {
+              "old": 0.1,
+              "new": 1.2
+            },
+            "cache_read_per_1m": {
+              "old": 0.018,
+              "new": 0.006
+            }
+          }
+        }
+      ],
+      "compared_to": "2026-12-29"
+    },
     {
       "date": "2026-12-29",
       "added_count": 0,
