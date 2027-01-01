@@ -1,8 +1,225 @@
 {
-  "updated_at": "2026-12-31T11:10:46+09:00",
+  "updated_at": "2027-01-01T11:17:28+09:00",
   "source": "https://openrouter.ai/api/v1/models",
-  "total_snapshots": 12,
+  "total_snapshots": 13,
   "entries": [
+    {
+      "date": "2027-01-01",
+      "added_count": 1,
+      "removed_count": 3,
+      "price_change_count": 11,
+      "added": [
+        {
+          "id": "z-ai/glm-5.4:tee",
+          "name": "Z.ai: GLM 5.4 (TEE)",
+          "prompt_per_1m": 1.4,
+          "completion_per_1m": 4.4
+        }
+      ],
+      "removed": [
+        {
+          "id": "microsoft/phi-4",
+          "name": "Microsoft: Phi 4"
+        },
+        {
+          "id": "mistralai/codestral-2508",
+          "name": "Mistral: Codestral 2508"
+        },
+        {
+          "id": "mistralai/codestral-2508:batch",
+          "name": "Mistral: Codestral 2508 (batch)"
+        }
+      ],
+      "price_changes": [
+        {
+          "id": "amazon/ergo-1.0:batch",
+          "name": "Amazon Ergo (batch)",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.458,
+              "new": 0.44
+            },
+            "completion_per_1m": {
+              "old": 1.338,
+              "new": 1.317
+            }
+          }
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.3,
+              "new": 0.15
+            },
+            "completion_per_1m": {
+              "old": 1.2,
+              "new": 0.6
+            },
+            "cache_read_per_1m": {
+              "old": 0.006,
+              "new": 0.003
+            }
+          }
+        },
+        {
+          "id": "google/gemma-4-26b-a4b-it",
+          "name": "Google: Gemma 4 26B A4B",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.0455,
+              "new": 0.032878
+            },
+            "completion_per_1m": {
+              "old": 0.221,
+              "new": 0.120553
+            },
+            "cache_read_per_1m": {
+              "old": 0.02275,
+              "new": 0.009225
+            }
+          }
+        },
+        {
+          "id": "google/gemma-4-31b-it",
+          "name": "Google: Gemma 4 31B",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.087,
+              "new": 0.079
+            },
+            "completion_per_1m": {
+              "old": 0.146,
+              "new": 0.132
+            },
+            "cache_read_per_1m": {
+              "old": 0.044,
+              "new": 0.039
+            }
+          }
+        },
+        {
+          "id": "meta-llama/llama-3.1-8b-instruct",
+          "name": "Meta: Llama 3.1 8B Instruct",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.02,
+              "new": 0.05
+            },
+            "completion_per_1m": {
+              "old": 0.04,
+              "new": 0.08
+            },
+            "cache_read_per_1m": {
+              "old": null,
+              "new": 0.025
+            }
+          }
+        },
+        {
+          "id": "qwen/qwen3.5-27b",
+          "name": "Qwen: Qwen3.5-27B",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.26,
+              "new": 0.195
+            },
+            "completion_per_1m": {
+              "old": 2.6,
+              "new": 1.56
+            }
+          }
+        },
+        {
+          "id": "qwen/qwen3.6-27b",
+          "name": "Qwen: Qwen3.6 27B",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.45,
+              "new": 0.32
+            },
+            "cache_read_per_1m": {
+              "old": 0.1,
+              "new": null
+            }
+          }
+        },
+        {
+          "id": "qwen/qwen4-35b-a3b",
+          "name": "Qwen: Qwen4 35B A3B",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.06,
+              "new": 0.02
+            },
+            "completion_per_1m": {
+              "old": 0.36,
+              "new": 0.15
+            },
+            "cache_read_per_1m": {
+              "old": 0.003,
+              "new": null
+            }
+          }
+        },
+        {
+          "id": "reflection/beam-1.0-501b-a23b",
+          "name": "Reflection: Beam 1.0 501B A23B",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.125,
+              "new": 0.26
+            },
+            "completion_per_1m": {
+              "old": 0.4,
+              "new": 1.0
+            },
+            "cache_read_per_1m": {
+              "old": 0.015,
+              "new": 0.04
+            }
+          }
+        },
+        {
+          "id": "~deepseek/deepseek-flash-latest",
+          "name": "DeepSeek: DeepSeek Flash Latest",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 0.3,
+              "new": 0.15
+            },
+            "completion_per_1m": {
+              "old": 1.2,
+              "new": 0.6
+            },
+            "cache_read_per_1m": {
+              "old": 0.006,
+              "new": 0.003
+            }
+          }
+        },
+        {
+          "id": "~z-ai/glm-latest:tee",
+          "name": "Z.ai: GLM Latest (TEE)",
+          "changes": {
+            "prompt_per_1m": {
+              "old": 1.8,
+              "new": 1.4
+            },
+            "completion_per_1m": {
+              "old": 5.75,
+              "new": 4.4
+            },
+            "cache_read_per_1m": {
+              "old": 0.45,
+              "new": 0.25998
+            }
+          }
+        }
+      ],
+      "compared_to": "2026-12-31"
+    },
     {
       "date": "2026-12-31",
       "added_count": 0,

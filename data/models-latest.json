@@ -1,8 +1,8 @@
 {
   "source": "https://openrouter.ai/api/v1/models",
-  "snapshot_date": "2026-12-31",
-  "fetched_at": "2026-12-31T11:10:46+09:00",
-  "model_count": 482,
+  "snapshot_date": "2027-01-01",
+  "fetched_at": "2027-01-01T11:17:28+09:00",
+  "model_count": 480,
   "models": [
     {
       "id": "aion-labs/aion-2.0",
@@ -86,8 +86,8 @@
       "name": "Amazon Ergo (batch)",
       "provider": "amazon",
       "context_length": 1048576,
-      "prompt_per_1m": 0.458,
-      "completion_per_1m": 1.338,
+      "prompt_per_1m": 0.44,
+      "completion_per_1m": 1.317,
       "cache_read_per_1m": 0.015,
       "cache_write_per_1m": null,
       "created": 1796147413
@@ -889,9 +889,9 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "provider": "deepseek",
       "context_length": 1048576,
-      "prompt_per_1m": 0.3,
-      "completion_per_1m": 1.2,
-      "cache_read_per_1m": 0.006,
+      "prompt_per_1m": 0.15,
+      "completion_per_1m": 0.6,
+      "cache_read_per_1m": 0.003,
       "cache_write_per_1m": null,
       "created": 1797250980
     },
@@ -1428,9 +1428,9 @@
       "name": "Google: Gemma 4 26B A4B",
       "provider": "google",
       "context_length": 262144,
-      "prompt_per_1m": 0.0455,
-      "completion_per_1m": 0.221,
-      "cache_read_per_1m": 0.02275,
+      "prompt_per_1m": 0.032878,
+      "completion_per_1m": 0.120553,
+      "cache_read_per_1m": 0.009225,
       "cache_write_per_1m": null,
       "created": 1775227989
     },
@@ -1461,9 +1461,9 @@
       "name": "Google: Gemma 4 31B",
       "provider": "google",
       "context_length": 262144,
-      "prompt_per_1m": 0.087,
-      "completion_per_1m": 0.146,
-      "cache_read_per_1m": 0.044,
+      "prompt_per_1m": 0.079,
+      "completion_per_1m": 0.132,
+      "cache_read_per_1m": 0.039,
       "cache_write_per_1m": null,
       "created": 1775148486
     },
@@ -1802,9 +1802,9 @@
       "name": "Meta: Llama 3.1 8B Instruct",
       "provider": "meta-llama",
       "context_length": 131072,
-      "prompt_per_1m": 0.02,
-      "completion_per_1m": 0.04,
-      "cache_read_per_1m": null,
+      "prompt_per_1m": 0.05,
+      "completion_per_1m": 0.08,
+      "cache_read_per_1m": 0.025,
       "cache_write_per_1m": null,
       "created": 1721692800
     },
@@ -1862,17 +1862,6 @@
       "cache_read_per_1m": null,
       "cache_write_per_1m": null,
       "created": 1745975193
-    },
-    {
-      "id": "microsoft/phi-4",
-      "name": "Microsoft: Phi 4",
-      "provider": "microsoft",
-      "context_length": 16384,
-      "prompt_per_1m": 0.07,
-      "completion_per_1m": 0.14,
-      "cache_read_per_1m": null,
-      "cache_write_per_1m": null,
-      "created": 1736489872
     },
     {
       "id": "minimax/minimax-m2.5",
@@ -1939,28 +1928,6 @@
       "cache_read_per_1m": 0.05,
       "cache_write_per_1m": null,
       "created": 1796311489
-    },
-    {
-      "id": "mistralai/codestral-2508",
-      "name": "Mistral: Codestral 2508",
-      "provider": "mistralai",
-      "context_length": 256000,
-      "prompt_per_1m": 0.3,
-      "completion_per_1m": 0.9,
-      "cache_read_per_1m": 0.03,
-      "cache_write_per_1m": null,
-      "created": 1754079630
-    },
-    {
-      "id": "mistralai/codestral-2508:batch",
-      "name": "Mistral: Codestral 2508 (batch)",
-      "provider": "mistralai",
-      "context_length": 256000,
-      "prompt_per_1m": 0.15,
-      "completion_per_1m": 0.45,
-      "cache_read_per_1m": 0.015,
-      "cache_write_per_1m": null,
-      "created": 1754079630
     },
     {
       "id": "mistralai/ministral-14b-2512",
@@ -3848,8 +3815,8 @@
       "name": "Qwen: Qwen3.5-27B",
       "provider": "qwen",
       "context_length": 262144,
-      "prompt_per_1m": 0.26,
-      "completion_per_1m": 2.6,
+      "prompt_per_1m": 0.195,
+      "completion_per_1m": 1.56,
       "cache_read_per_1m": null,
       "cache_write_per_1m": null,
       "created": 1772053810
@@ -3936,9 +3903,9 @@
       "name": "Qwen: Qwen3.6 27B",
       "provider": "qwen",
       "context_length": 262144,
-      "prompt_per_1m": 0.45,
+      "prompt_per_1m": 0.32,
       "completion_per_1m": 3.2,
-      "cache_read_per_1m": 0.1,
+      "cache_read_per_1m": null,
       "cache_write_per_1m": null,
       "created": 1777255064
     },
@@ -4134,9 +4101,9 @@
       "name": "Qwen: Qwen4 35B A3B",
       "provider": "qwen",
       "context_length": 1048576,
-      "prompt_per_1m": 0.06,
-      "completion_per_1m": 0.36,
-      "cache_read_per_1m": 0.003,
+      "prompt_per_1m": 0.02,
+      "completion_per_1m": 0.15,
+      "cache_read_per_1m": null,
       "cache_write_per_1m": null,
       "created": 1796350868
     },
@@ -4200,9 +4167,9 @@
       "name": "Reflection: Beam 1.0 501B A23B",
       "provider": "reflection",
       "context_length": 1048576,
-      "prompt_per_1m": 0.125,
-      "completion_per_1m": 0.4,
-      "cache_read_per_1m": 0.015,
+      "prompt_per_1m": 0.26,
+      "completion_per_1m": 1.0,
+      "cache_read_per_1m": 0.04,
       "cache_write_per_1m": null,
       "created": 1792160499
     },
@@ -4988,6 +4955,17 @@
       "created": 1796186836
     },
     {
+      "id": "z-ai/glm-5.4:tee",
+      "name": "Z.ai: GLM 5.4 (TEE)",
+      "provider": "z-ai",
+      "context_length": 262144,
+      "prompt_per_1m": 1.4,
+      "completion_per_1m": 4.4,
+      "cache_read_per_1m": 0.25998,
+      "cache_write_per_1m": null,
+      "created": 1796186836
+    },
+    {
       "id": "z-ai/glm-5v-turbo",
       "name": "Z.ai: GLM 5V Turbo",
       "provider": "z-ai",
@@ -5047,9 +5025,9 @@
       "name": "DeepSeek: DeepSeek Flash Latest",
       "provider": "~deepseek",
       "context_length": 1048576,
-      "prompt_per_1m": 0.3,
-      "completion_per_1m": 1.2,
-      "cache_read_per_1m": 0.006,
+      "prompt_per_1m": 0.15,
+      "completion_per_1m": 0.6,
+      "cache_read_per_1m": 0.003,
       "cache_write_per_1m": null,
       "created": 1789399150
     },
@@ -5299,10 +5277,10 @@
       "id": "~z-ai/glm-latest:tee",
       "name": "Z.ai: GLM Latest (TEE)",
       "provider": "~z-ai",
-      "context_length": 1048576,
-      "prompt_per_1m": 1.8,
-      "completion_per_1m": 5.75,
-      "cache_read_per_1m": 0.45,
+      "context_length": 262144,
+      "prompt_per_1m": 1.4,
+      "completion_per_1m": 4.4,
+      "cache_read_per_1m": 0.25998,
       "cache_write_per_1m": null,
       "created": 1787151053
     }
